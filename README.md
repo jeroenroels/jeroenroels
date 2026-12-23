@@ -1,66 +1,46 @@
 <div align="center">
 
-# Hi, I'm Jeroen 👋
+## Jeroen Roels
 
-### Technical Consultant · Full-Stack Engineer · SAP Specialist
+### From business process to shipped app, with AI in the loop.
 
-*Turning complex business processes into applications people actually enjoy using.*
+SAP & full-stack engineer · SAP BTP · S/4HANA Cloud · Open to SAP + AI roles
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jeroen-roels-52087449)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jeroen@reforce-consulting.be)
+[LinkedIn](https://www.linkedin.com/in/jeroen-roels-52087449) · [Email](mailto:jeroen@reforce-consulting.be)
 
-</div>
+<br/>
 
----
+<table>
+<tr>
+<td align="center" width="33%">🤖<br/><b>Agentic engineering</b><br/><sub>Multi-agent workflows that plan, code, test and review, with a human approving what ships</sub></td>
+<td align="center" width="33%">🧩<br/><b>SAP extensions</b><br/><sub>CAP services and Fiori apps for S/4HANA Cloud</sub></td>
+<td align="center" width="33%">🧪<br/><b>Built-in quality</b><br/><sub>WDI5 end-to-end tests and AI code review on every PR</sub></td>
+</tr>
+</table>
 
-## 🧭 About me
+<br/>
 
-Software engineering is my day-to-day, but for me it's about more than writing code. It's about **analysing difficult business processes and translating them into user-friendly applications**, so customers and partners enjoy their daily work as much as I enjoy mine.
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-191919?style=flat-square&logo=anthropic&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white)
+![AI Agents](https://img.shields.io/badge/AI_Agents-6E40C9?style=flat-square&logo=probot&logoColor=white)
+![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
 
-I'm driven by new technology and use that curiosity to keep growing across the SAP ecosystem and the modern web stack.
+<img src="https://skillicons.dev/icons?i=ts,js,py,vue,react,tailwind,nodejs,php,supabase,githubactions" alt="Stack icons" />
 
-## 🔭 Currently working on
-
-- **SAP CAP**: building services on the Cloud Application Programming model
-- **UI5 / Fiori**: enterprise-grade user interfaces
-- **ReactJS**: modern frontends
-- **PHP**: backend and web development
-
-## 🛠️ Tech stack
-
-**SAP**
-
-![SAPUI5](https://img.shields.io/badge/SAPUI5-0FAAFF?style=flat-square&logo=sap&logoColor=white)
-![OpenUI5](https://img.shields.io/badge/OpenUI5-1A9FFF?style=flat-square&logo=sap&logoColor=white)
-![SAP Fiori](https://img.shields.io/badge/SAP_Fiori-0070F2?style=flat-square&logo=sap&logoColor=white)
+![ABAP](https://img.shields.io/badge/ABAP-1B90FF?style=flat-square&logo=sap&logoColor=white)
 ![SAP CAP](https://img.shields.io/badge/SAP_CAP-0A6ED1?style=flat-square&logo=sap&logoColor=white)
-![SAP BTP](https://img.shields.io/badge/SAP_BTP-0FAAFF?style=flat-square&logo=sap&logoColor=white)
-![SAP CPI](https://img.shields.io/badge/SAP_CPI-354A5F?style=flat-square&logo=sap&logoColor=white)
+![SAPUI5](https://img.shields.io/badge/SAPUI5-0FAAFF?style=flat-square&logo=sap&logoColor=white)
+![SAP Fiori](https://img.shields.io/badge/SAP_Fiori-0070F2?style=flat-square&logo=sap&logoColor=white)
+![SAP BTP](https://img.shields.io/badge/SAP_BTP-0A6ED1?style=flat-square&logo=sap&logoColor=white)
+![SAP Cloud Integration](https://img.shields.io/badge/SAP_Cloud_Integration-354A5F?style=flat-square&logo=sap&logoColor=white)
+![S/4HANA Cloud](https://img.shields.io/badge/S%2F4HANA_Cloud-1B90FF?style=flat-square&logo=sap&logoColor=white)
 
-**Web & Full Stack**
+<br/>
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-## 🤝 Let's collaborate
-
-I'm open to collaborating on **full-stack projects**, especially where SAP and modern web technology meet.
-
-📫 **Reach me at:** [jeroen@reforce-consulting.be](mailto:jeroen@reforce-consulting.be)
-
----
-
-## 📊 GitHub stats
-
-<div align="center">
-
-<!-- Replace jeroenroels with your GitHub username -->
-<img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=jeroenroels&show_icons=true&theme=transparent&hide_border=true" />
-<img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jeroenroels&layout=compact&theme=transparent&hide_border=true" />
+<sub>Let's talk about SAP + AI · jeroen@reforce-consulting.be</sub>
 
 </div>
