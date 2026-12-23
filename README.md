@@ -20,6 +20,17 @@ SAP & full-stack engineer · SAP BTP · S/4HANA Cloud · Open to SAP + AI roles
 
 <br/>
 
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-191919?style=flat-square&logo=anthropic&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white)
+![AI Agents](https://img.shields.io/badge/AI_Agents-6E40C9?style=flat-square&logo=probot&logoColor=white)
+![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
+
 <img src="https://skillicons.dev/icons?i=ts,js,py,vue,react,tailwind,nodejs,php,supabase,githubactions" alt="Stack icons" />
 
 ![ABAP](https://img.shields.io/badge/ABAP-1B90FF?style=flat-square&logo=sap&logoColor=white)
@@ -29,10 +40,6 @@ SAP & full-stack engineer · SAP BTP · S/4HANA Cloud · Open to SAP + AI roles
 ![SAP BTP](https://img.shields.io/badge/SAP_BTP-0A6ED1?style=flat-square&logo=sap&logoColor=white)
 ![SAP Cloud Integration](https://img.shields.io/badge/SAP_Cloud_Integration-354A5F?style=flat-square&logo=sap&logoColor=white)
 ![S/4HANA Cloud](https://img.shields.io/badge/S%2F4HANA_Cloud-1B90FF?style=flat-square&logo=sap&logoColor=white)
-
-![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square&logo=anthropic&logoColor=white)
-![AI Agents](https://img.shields.io/badge/AI_Agents-6E40C9?style=flat-square&logo=probot&logoColor=white)
 
 <br/>
 
