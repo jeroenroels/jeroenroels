@@ -20,13 +20,19 @@ SAP & full-stack engineer · SAP BTP · S/4HANA Cloud · Open to SAP + AI roles
 
 <br/>
 
-<img src="https://skillicons.dev/icons?i=ts,nodejs,react,php,supabase,githubactions" alt="Stack icons" />
+<img src="https://skillicons.dev/icons?i=ts,js,py,vue,react,tailwind,nodejs,php,supabase,githubactions" alt="Stack icons" />
 
+![ABAP](https://img.shields.io/badge/ABAP-1B90FF?style=flat-square&logo=sap&logoColor=white)
 ![SAP CAP](https://img.shields.io/badge/SAP_CAP-0A6ED1?style=flat-square&logo=sap&logoColor=white)
-![SAPUI5](https://img.shields.io/badge/UI5_/_Fiori-0FAAFF?style=flat-square&logo=sap&logoColor=white)
-![SAP BTP](https://img.shields.io/badge/BTP-0070F2?style=flat-square&logo=sap&logoColor=white)
+![SAPUI5](https://img.shields.io/badge/SAPUI5-0FAAFF?style=flat-square&logo=sap&logoColor=white)
+![SAP Fiori](https://img.shields.io/badge/SAP_Fiori-0070F2?style=flat-square&logo=sap&logoColor=white)
+![SAP BTP](https://img.shields.io/badge/SAP_BTP-0A6ED1?style=flat-square&logo=sap&logoColor=white)
+![SAP Cloud Integration](https://img.shields.io/badge/SAP_Cloud_Integration-354A5F?style=flat-square&logo=sap&logoColor=white)
+![S/4HANA Cloud](https://img.shields.io/badge/S%2F4HANA_Cloud-1B90FF?style=flat-square&logo=sap&logoColor=white)
+
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square&logo=anthropic&logoColor=white)
+![AI Agents](https://img.shields.io/badge/AI_Agents-6E40C9?style=flat-square&logo=probot&logoColor=white)
 
 <br/>
 
