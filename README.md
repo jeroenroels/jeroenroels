@@ -12,7 +12,7 @@ SAP & full-stack engineer · SAP BTP · S/4HANA Cloud · Open to SAP + AI roles
 
 <table>
 <tr>
-<td align="center" width="33%">🏭<br/><b>AI software factory</b><br/><sub>Agents go from spec to tested, reviewed pull request</sub></td>
+<td align="center" width="33%">🤖<br/><b>Agentic engineering</b><br/><sub>Multi-agent workflows that plan, code, test and review, with a human approving what ships</sub></td>
 <td align="center" width="33%">🧩<br/><b>SAP extensions</b><br/><sub>CAP services and Fiori apps for S/4HANA Cloud</sub></td>
 <td align="center" width="33%">🧪<br/><b>Built-in quality</b><br/><sub>WDI5 end-to-end tests and AI code review on every PR</sub></td>
 </tr>
